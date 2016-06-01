@@ -9,7 +9,7 @@ The artifact coordinate is currently `com.blackducksoftware.bdio:bdio:2.0.0-SNAP
 To generate a Black Duck I/O document, you need to have an output stream to write to and a "linked data context":
 
 ````
-try (BillOfMaterialsWriter writer = new BillOfMaterialsWriter(new LinkedDataContext(), out)) {
+try (BdioWriter writer = new BdioWriter(new LinkedDataContext(), out)) {
     // Call `writer.write(Node)` a lot...
 }
 ````
@@ -34,7 +34,7 @@ The first example is similar to what the Hub's Protex BOM tool does (in fact the
 
 ````
 final LinkedDataContext context = new LinkedDataContext();
-try (BillOfMaterialsWriter writer = new BillOfMaterialsWriter(context, out)) {
+try (BdioWriter writer = new BdioWriter(context, out)) {
     BillOfMaterials bom = new BillOfMaterials();
     bom.setId("http://protex.example.com/p/projects/c_foobar_5000#SPDXRef-DOCUMENT");
     bom.setName("FooBar");
@@ -67,7 +67,7 @@ The next example shows how you can relate nodes via a relationship. In this case
 
 ````
 final LinkedDataContext context = new LinkedDataContext();
-try (BillOfMaterialsWriter writer = new BillOfMaterialsWriter(context, out)) {
+try (BdioWriter writer = new BdioWriter(context, out)) {
     BillOfMaterials bom = new BillOfMaterials();
     bom.setId("http://test.example.com/projects/ProjectA/bom#SPDXRef-DOCUMENT");
     bom.setName("Project A Dependencies");
