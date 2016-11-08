@@ -75,7 +75,7 @@ try (BdioWriter writer = new BdioWriter(context, out)) {
     bom.setCreationInfo(CreationInfo.currentTool());
     writer.write(bom);
  
-    Component projectA = new Component();
+    Project projectA = new Project();
     projectA.setId("http://test.example.com/projects/ProjectA");
     projectA.setName("Project A");
     projectA.setVersion("2.0");
