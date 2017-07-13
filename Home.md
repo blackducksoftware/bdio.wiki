@@ -4,7 +4,7 @@ The Black Duck I/O format is a JSON-LD based format used to model data for excha
 
 While technically Black Duck I/O data can be produced by any tool that generates JSON, we have defined a Java API to help generate things in a predicable way.
 
-The artifact coordinate is currently `com.blackducksoftware.bdio:bdio:2.0.0-SNAPSHOT`
+The artifact coordinate is currently `com.blackducksoftware.bdio:bdio:2.0.1-SNAPSHOT`
 
 To generate a Black Duck I/O document, you need to have an output stream to write to and a "linked data context":
 
