@@ -98,3 +98,15 @@ The `bdio spec` subcommand prints out the BDIO specification as a Markdown docum
 ### SPDX
 
 The `bdio spdx` subcommand generates a BDIO document describing the licenses found in the SPDX specification.
+
+# Examples
+
+The following illustrates some practical examples of how the BDIO Tool can be leveraged.
+
+```bash
+
+# Visualize a small BDIO data set stored in a Black Duck deployment
+# (assumes the Postgres server allows password authentication to remote connections)
+$ bdio viz --graph sqlg -D jdbc.url=jdbc:postgresql://localhost:55436/bdio -D jdbc.username=blackduck -D jdbc.password=password
+
+```
