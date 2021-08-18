@@ -1,1 +1,1 @@
-Documentation for 3.0.0 is still pending, you can reference the 2.x documentation [here](https://github.com/blackducksoftware/bdio/wiki/Home/2f823367ef664e40249f1d9bc1210a41e1a3ad3b) or the draft specification [here](https://blackducksoftware.github.io/bdio/specification/2.0).
+Documentation for 3.0.0 is still pending, you can reference the 2.x documentation [here](https://github.com/blackducksoftware/bdio/wiki/Home/2f823367ef664e40249f1d9bc1210a41e1a3ad3b) or the 2.1 specification [here](https://blackducksoftware.github.io/bdio/specification/2.1).
